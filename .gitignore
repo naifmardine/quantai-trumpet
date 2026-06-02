@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# datasets (conteudo de terceiros — nao versionar)
+*.csv
+*.ods
+*.xlsx
+data/
